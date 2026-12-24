@@ -1,0 +1,21 @@
+#### ceiling of a number
+class ceilingofanumber {
+    public static void main(String[] args){
+        int[] arr = {3,4,5,6,8,10};
+        int target = 7;
+        int low = 0;
+        int high = arr.length-1;
+        int result = -1;
+        while(low<=high){
+            int mid = low+(high-low)/2;
+            if(arr[mid]>=target){
+                result=arr[mid];
+                high = mid-1;
+            }
+            else {
+                low = mid+1;
+            }
+        }
+        System.out.println(result);
+    }
+}
